@@ -40,10 +40,12 @@ Much less is known about symmetric and skew-symmetric matrix Schubert varieties,
 
 ---
 
-### TBD
-**Group leader(s):** Ayah Almousa
+### $C_p$-Mackey functors
+**Group leader(s):** Thomas Brazelton and Ben Spitz
 
-**Abstract:** 
+**Abstract:** In equivariant algebraic topology, Mackey functors play the role of abelian groups. Computations with Mackey functors have been central in resolving various problems in algebraic topology, including the Kervaire invariant one problem. In non-equivariant topology, computations are aided by the use of software, e.g. for spectral sequence computations. In equivariant algebraic topology, no such software exists, and current computations are all done by hand.
+
+The goal of this project is to encode the theory of Mackey functors over a cyclic group of prime (power) order, and subsequently to develop methods to compute free resolutions, Ext, Tor, and box products for such Mackey functors. The proposed software would dramatically improve the computational capabilities of mathematicians working in equivariant homotopy theory, representation theory, and equivariant algebra more broadly.
 
 ---
 
