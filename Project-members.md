@@ -7,37 +7,37 @@ First Name | Last Name | Institution
 -- | -- | --
 
 ## Elimination templates
-**Leader**: Tim Duff (University of Missouri)
+**Leader: Tim Duff (University of Missouri)**
 
 First Name | Last Name | Institution
 -- | -- | --
 
 ## Expanding interval arithmetic in Macaulay2
-**Leader**: Michael Burr (Clemson University)
+**Leader: Michael Burr (Clemson University)**
 
 First Name | Last Name | Institution
 -- | -- | --
 
 ## Homological algebra over the exterior algebra
-**Leader**: Michael Brown (Auburn University) and Greg Smith (Queen's University)
+**Leaders: Michael Brown (Auburn University) and Greg Smith (Queen's University)**
 
 First Name | Last Name | Institution
 -- | -- | --
 
 ## InvariantRing 3.0
-**Leader**: Francesca Gandini (Kalamazoo College)
+**Leader: Francesca Gandini (Kalamazoo College)**
 
 First Name | Last Name | Institution
 -- | -- | --
 
 ## Traces and norms of symmetric bilinear forms
-**Leader**: Gabriel Ong (Bonn)
+**Leader: Gabriel Ong (Bonn)**
 
 First Name | Last Name | Institution
 -- | -- | --
 
 ## Weighted and equivariant Ehrhart theory
-**Leader**: Oliver Clarke (Durham University)
+**Leader: Oliver Clarke (Durham University)**
 
 First Name | Last Name | Institution
 -- | -- | --
