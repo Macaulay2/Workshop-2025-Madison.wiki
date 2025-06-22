@@ -1,6 +1,6 @@
 Here is a tentative list of project members. You may move to a different project simply by editing this wiki page, but be sure to check with the project leaders first!
 
-### $C_p$-Mackey functors
+## $C_p$-Mackey functors
 **Leaders: Thomas Brazelton (Harvard) and Ben Spitz (UVA/Indiana)**
 
 First Name | Last Name | Institution | Status
