@@ -47,6 +47,7 @@ Caitlin | Davis | University of Wisconsin-Madison | Graduate Student
 Jiaheng | Li | Georgia Tech | Graduate Student
 Jianuo | Zhou | Georgia Tech | Graduate Student
 Andrew | Karsten | Auburn University | Graduate Student
+Mahrud | Sayrafi | McMaster University | Postdoc
 
 ## InvariantRing 3.0
 **Leader: Francesca Gandini (Kalamazoo College)**
