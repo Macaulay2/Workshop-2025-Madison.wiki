@@ -36,7 +36,7 @@ Anton | Leykin | Georgia Tech | Faculty
 Doug | Torrance | Piedmont University | Faculty
 
 ## Homological algebra over the exterior algebra
-**Leaders: Michael Brown (Auburn University) and Greg Smith (Queen's University)**
+**Leaders: Michael Brown (Auburn University) and Gregory G. Smith (Queen's University)**
 
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
