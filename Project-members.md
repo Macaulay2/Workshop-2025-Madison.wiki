@@ -7,6 +7,7 @@ First Name | Last Name | Institution | Status
 -- | -- | -- | --
 David | Chan | Michigan State University | Postdoc
 Jelena | Mojsilovic | Purdue University | Graduate Student
+Benjamin | Mudrak | Purdue University | Graduate Student
 Chase | Vogeli | Cornell University | Graduate Student
 Chenglu | Wang | Harvard University | Graduate Student
 Michael | Zeng | University of Washington | Graduate Student
@@ -58,7 +59,6 @@ Sasha | Arasha | St Olaf College | Undergraduate Student
 Michael | Byrd | Clemson University | Graduate Student
 Sean | Grate | Auburn University | Graduate Student
 Jeong-Hoon | Ju | Pusan National University | Graduate Student
-Benjamin | Mudrak | Purdue University | Graduate Student
 Gordie | Novak | St. Olaf College | Undergraduate Student
 Sumner | Strom | St Olaf College | Undergraduate Student
 
