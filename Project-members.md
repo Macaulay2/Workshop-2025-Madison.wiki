@@ -63,7 +63,7 @@ Gordie | Novak | St. Olaf College | Undergraduate Student
 Sumner | Strom | St Olaf College | Undergraduate Student
 
 ## Traces and norms of symmetric bilinear forms
-**Leader: Gabriel Ong (Bonn)**
+**Leaders: Gabriel Ong (Bonn) and Sabrina Pauli (Darmstadt)**
 
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
