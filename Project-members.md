@@ -34,6 +34,7 @@ First Name | Last Name | Institution | Status
 Ruiqi | Huang | Georgia Tech | Graduate Student
 Kisun | Lee | Clemson University | Postdoc
 Anton | Leykin | Georgia Tech | Faculty
+Andrew | Tawfeek | University of Washington | Graduate Student
 Doug | Torrance | Piedmont University | Faculty
 
 ## Homological algebra over the exterior algebra
@@ -84,5 +85,4 @@ David | Crosby | University of Arkansas | Graduate Student
 Mike | Cummings | University of Waterloo | Graduate Student
 Javier | Gonzalez Anaya | Harvey Mudd College | Postdoc
 Wing (Karolyn) | So | Simon Fraser University | Graduate Student
-Andrew | Tawfeek | University of Washington | Graduate Student
 Michael | Wijaya | Trinity School | High School Teacher
