@@ -58,7 +58,6 @@ First Name | Last Name | Institution | Status
 -- | -- | -- | --
 Sasha | Arasha | St Olaf College | Undergraduate Student
 Michael | Byrd | Clemson University | Graduate Student
-Sean | Grate | Auburn University | Graduate Student
 Jeong-Hoon | Ju | Pusan National University | Graduate Student
 Gordie | Novak | St. Olaf College | Undergraduate Student
 Sumner | Strom | St Olaf College | Undergraduate Student
@@ -86,3 +85,4 @@ Mike | Cummings | University of Waterloo | Graduate Student
 Javier | Gonzalez Anaya | Harvey Mudd College | Postdoc
 Wing (Karolyn) | So | Simon Fraser University | Graduate Student
 Michael | Wijaya | Trinity School | High School Teacher
+Sean | Grate | Auburn University | Graduate Student
